@@ -32,6 +32,7 @@
 | `title`         | string    | not null                       |
 | `author_id`     | integer   | not null, indexed, foreign key |
 | `views`         | integer   | not null                       |
+| `faves_num`     | integer   | not null                       |
 | `description`   | string    |                                |
 | `tags`          | string    |                                |
 | `people`        | string    |                                |
