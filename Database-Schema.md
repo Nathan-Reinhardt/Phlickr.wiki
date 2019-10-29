@@ -31,6 +31,7 @@
 | `id`            | integer   | not null, primary key          |
 | `title`         | string    | not null                       |
 | `author_id`     | integer   | not null, indexed, foreign key |
+| `album_id`      | integer   | indexed, foreign key           |
 | `views`         | integer   | not null                       |
 | `faves_num`     | integer   | not null                       |
 | `description`   | string    |                                |
@@ -39,7 +40,9 @@
 | `created_at`    | datetime  | not null                       |
 | `updated_at`    | datetime  | not null                       |
 * `author_id` references `users`
+* `album_id` references `albums`
 * index on `author_id, unique: true`
+* index on `album_id, unique: true`
 
 ## `faves`
 | column_name  | data type | details                        |
@@ -63,6 +66,3 @@
 * `user_id` references `users`
 * `photo_id` references `photos`
 * index on `[:photo_id, :user_id], unique: true`
-
-#### Note: Was going to add a table for followings and followers, but was not totally sure.
-#### Also was not sure about adding a foreign key in photos for albums cause a photo does not need to be in an album. Albums though have many photos. Also was thinking of adding a Groups table, but didn't wanna get too complicated.
