@@ -35,7 +35,6 @@
 | `views`         | integer   | not null                       |
 | `faves_num`     | integer   | not null                       |
 | `description`   | string    |                                |
-| `tags`          | string    |                                |
 | `people`        | string    |                                |
 | `created_at`    | datetime  | not null                       |
 | `updated_at`    | datetime  | not null                       |
@@ -66,3 +65,14 @@
 * `user_id` references `users`
 * `photo_id` references `photos`
 * index on `[:photo_id, :user_id], unique: true`
+
+## `tags`
+| column_name  | data type | details                        |
+|--------------|-----------|--------------------------------|
+| `id`         | integer   | not null, primary key          |
+| `photo_id`   | integer   | not null, indexed, foreign key |
+| `tags`       | string    | array, true                    |
+| `created_at` | datetime  | not null                       |
+| `updated_at` | datetime  | not null                       |
+*`photo_id` references `photos`
+* index on `photo_id, unique: true`
