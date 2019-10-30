@@ -74,5 +74,5 @@
 | `tags`       | string    | array, true                    |
 | `created_at` | datetime  | not null                       |
 | `updated_at` | datetime  | not null                       |
-*`photo_id` references `photos`
+* `photo_id` references `photos`
 * index on `photo_id, unique: true`
