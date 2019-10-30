@@ -1,47 +1,41 @@
 {
   entities: {
-    chirps: {
+    users: {
       1: {
         id: 1,
-        body: "bluebirds like blueberries",
-        authorId: 11,
+        first_name: "Nathan",
+        last_name: "Reinhardt",
+        email: "nreinhardt7891@gmail.com",
+        age: 22
       },
       2: {
         id: 2,
-        body: "bluebirds also like blue potatoes",
-        authorId: 25,
+        first_name: "Shaggy",
+        last_name: "Myers",
+        email: "SMyers@hotmail.com",
+        age: 31
       },
       3: {
         id: 3,
-        body: "bluebirds are more like fruit",
-        authorId: 11,
-      }
+        first_name: "Carly",
+        last_name: "Shannon",
+        email: "CarlyS@yahoo.com",
+        age: 25
+      },
     },
-    users: {
-      11: {
-        id: 11,
-        username: "blue_macaw",
-        authoredChirpIds: [1, 3],        
+    album: {
+      1: {
+        id: 1,
+        title: "Hawaii",
+        description: "I love these photos from the islands",    
+        user_id: 3    
       },
-      25: {
-        id: 25,
-        username: "blue_toucan",
-        authoredChirpIds: [2]
+      2: {
+        id: 2,
+        title: "Britain",
+        description: "The great country of Britain",    
+        user_id: 1    
       }
-    },
-    chirpLikes: {
-      10: {
-        likerId: 11,
-        chirpId: 1,
-      },
-      11: {
-        likerId: 25,
-        chirpId: 1,
-      },
-      12: {
-        likerId: 25,
-        chirpId: 3,
-      },
     }
   },
   ui: {
