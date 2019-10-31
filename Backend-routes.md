@@ -27,3 +27,25 @@
  * `PATCH /api/photos/:id` - edit a photo
  * `DELETE /api/photos/:id` - remove a photo
 
+### `faves`
+ * `POST /api/photos/:photo_id/faves` - favorite a photo
+ * `DELETE /api/photos/:photo_id/faves` - unfavorite a photo
+
+### `comments`
+ * `GET /api/photos/:photo_id/comments` 
+   - returns all relevant comments
+
+ * `POST /api/photos/:photo_id/comments` - creates a comment
+ * `PATCH /api/photos/:photo_id/comments/comments:id`
+   - edit a comment
+
+ * `DELETE /api/photos/:photo_id/comments/comments:id`
+   - remove a comment
+
+### `tags`
+ * `GET /api/photos/:photo_id/tags` 
+   - returns all relevant tags
+
+ * `POST /api/photos/:photo_id/tags` - create new tags
+ * `PATCH /api/photos/:photo_id/tags/tags:id` - edit tags
+ * `DELETE /api/photos/:photo_id/tags/tags:id` - delete tags
