@@ -37,6 +37,81 @@
         description: "The great country of Britain",    
         user_id: 1    
       }
+    },
+    photos: {
+      1: {
+        id: 1,
+        title: "Aloha",    
+        author_id: 3,
+        album_id: 1,
+        views: 10,
+        description: "Sun shines bright on the warm waters"
+      },
+      2: {
+        id: 2,
+        title: "Soothing Market",    
+        author_id: 1,
+        album_id: 2,
+        views: 25,
+        description: "Market place is booming with lots of people"
+      },
+      2: {
+        id: 3,
+        title: "Camping Yellowstone",    
+        author_id: 2,
+        album_id: null,
+        views: 42,
+        description: "Giant rocks look super detailed from nature"
+      }
+    },
+    faves: {
+      1: {
+        id: 1,
+        faves_num: 4,    
+        photo_id: 2
+      },
+      2: {
+        id: 2,
+        faves_num: 8,    
+        photo_id: 3
+      },
+      3: {
+        id: 3,
+        faves_num: 20,    
+        photo_id: 1
+      }
+    },
+    comments: {
+      1: {
+        id: 1,
+        user_id: 2,    
+        photo_id: 3,
+        body: "I love the atmosphere in this picture"
+      },
+      2: {
+        id: 2,
+        user_id: 1,    
+        photo_id: 2,
+        body: "Look how happy they all are!"
+      },
+      3: {
+        id: 3,
+        user_id: 3,    
+        photo_id: 1,
+        body: "I wanna go there now :)"
+      }
+    },
+    tags: {
+      1: {
+        id: 1,    
+        photo_id: 3,
+        tags: ["camping", "nature"]
+      },
+      2: {
+        id: 2,    
+        photo_id: 1,
+        tags: ["beach", "ocean", "sun"]
+      }
     }
   },
   ui: {
@@ -44,7 +119,9 @@
   },
   errors: {
     login: ["Incorrect username/password combination"],
-    chirpForm: ["Chirp body cannot be blank"],
+    albumForm: ["Title can't be blank"],
+    photoForm: ["Title can't be blank"],
+    commentForm: ["Body can't be blank"]
   },
-  session: { currentUserId: 25 }
+  session: { currentUserId: 15 }
 }
