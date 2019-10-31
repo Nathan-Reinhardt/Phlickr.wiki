@@ -1,5 +1,13 @@
 ## Frontend Routes
 
+Components are:
+
 * `Root`
    - `App`
-      - `Exam`
+      - `NavBar`
+      -
+      - `Footer`
+
+The following routes, defined in `App` will render between `NavBar` and `Footer`
+
+ *
