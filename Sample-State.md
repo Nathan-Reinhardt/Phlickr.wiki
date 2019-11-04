@@ -24,7 +24,7 @@
         age: 25
       },
     },
-    album: {
+    albums: {
       1: {
         id: 1,
         title: "Hawaii",
