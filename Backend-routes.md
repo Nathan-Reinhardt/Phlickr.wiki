@@ -26,11 +26,16 @@
  * `DELETE /api/users/users_id/albums/:id` - remove an album
 
 ### `photos`
+#### For Everyone:
  * `GET /api/photos` - returns relevant photos
  * `GET /api/photos/:id` - returns a photo
- * `POST /api/photos` - creates a photo
- * `PATCH /api/photos/:id` - edit a photo
- * `DELETE /api/photos/:id` - remove a photo
+
+#### For single user:
+ * `GET /api/users/users_id/photos` - returns relevant photos
+ * `GET /api/photos/users/users_id/:id` - returns a photo
+ * `POST /api/users/users_id/photos` - creates a photo
+ * `PATCH /api/users/users_id/photos/:id` - edit a photo
+ * `DELETE /api/users/users_id/photos/:id` - remove a photo
 
 ### `faves`
  * `GET /api/users/:users_id/faves` - all favorites
