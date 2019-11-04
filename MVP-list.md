@@ -29,8 +29,12 @@ Phlickr, is a Flickr clone, used to store photos on a cloud and able to share th
  * A user is able to comment on photos
  * Able to create, remove, and edit comments on a photo
 
-### 6. Follows (11/17/2019, 3 Days)
+### 6. Tags (11/16/2019, 2 Days)
+ * Tags go on photos.
+ * Helps when you search for a photo with that tag.
+
+### 7. Follows (Bonus)
  * User is able to follow another user.
  * User able to unfollow a user they are currently following.
 
-### 7. Production README (11/18/2019, 1 Day)
+### 8. Production README (11/17/2019, 1 Day)
