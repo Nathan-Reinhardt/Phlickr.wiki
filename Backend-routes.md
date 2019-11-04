@@ -14,18 +14,20 @@
  * `DELETE /api/session` - log out
 
 ### `albums`
+#### For Everyone:
  * `GET /api/albums` - returns relevant albums
  * `GET /api/albums/:id` - returns an album
 
- * `GET /api/users/users_id/albums` - returns relevant albums
- * `GET /api/users/users_id/"come back"albums/:id` - returns an album
- * `POST /api/users/albums` - creates an album
- * `PATCH /api/users/albums/:id` - edit an album
- * `DELETE /api/albums/:id` - remove an album
+#### For single user:
+ * `GET /api/users/users_id/albums` - returns all user's albums
+ * `GET /api/users/users_id/albums/album:id` - returns a user's album
+ * `POST /api/users/users_id/albums` - creates an album
+ * `PATCH /api/users/users_id/albums/:id` - edit an album
+ * `DELETE /api/users/users_id/albums/:id` - remove an album
 
 ### `photos`
  * `GET /api/photos` - returns relevant photos
- * `GET /api/photos` - returns a photo
+ * `GET /api/photos/:id` - returns a photo
  * `POST /api/photos` - creates a photo
  * `PATCH /api/photos/:id` - edit a photo
  * `DELETE /api/photos/:id` - remove a photo
@@ -33,17 +35,17 @@
 ### `faves`
  * `GET /api/users/:users_id/faves` - all favorites
  * `POST /api/users/:users_id/faves` - favorite a photo
- * `DELETE /api/users/:users_id/faves/:faves_id` - unfavorite a photo
+ * `DELETE /api/users/:users_id/faves/:id` - unfavorite a photo
 
 ### `comments`
  * `GET /api/photos/:photo_id/comments` 
    - returns all relevant comments
 
  * `POST /api/photos/:photo_id/comments` - creates a comment
- * `PATCH /api/photos/:photo_id/comments/comments:id`
+ * `PATCH /api/photos/:photo_id/comments/:id`
    - edit a comment
 
- * `DELETE /api/photos/:photo_id/comments/comments:id`
+ * `DELETE /api/photos/:photo_id/comments/:id`
    - remove a comment
 
 ### `tags`
