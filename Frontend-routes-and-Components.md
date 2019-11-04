@@ -5,15 +5,7 @@ Components are:
 * `Root`
    - `App`
       - `NavBar`
-      - `Profile`
-      - `PhotoIndex`
-         - `PhotoIndexItem`
-            - `CommentIndex`
-         - `PhotoShow`
-      - `PhotoForm`
-      - `AlbumIndex`
-         - `AlbumIndexItem`
-      - `AlbumForm`
+      -  Main Component
       - `Footer`
 
 The following routes, defined in `App` will render between `NavBar` and `Footer`
