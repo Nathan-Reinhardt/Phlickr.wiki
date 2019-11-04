@@ -45,6 +45,7 @@
         author_id: 3,
         album_id: 1,
         views: 10,
+        faves_num: 4,
         description: "Sun shines bright on the warm waters"
       },
       2: {
@@ -53,6 +54,7 @@
         author_id: 1,
         album_id: 2,
         views: 25,
+        faves_num: 8,
         description: "Market place is booming with lots of people"
       },
       2: {
@@ -61,6 +63,7 @@
         author_id: 2,
         album_id: null,
         views: 42,
+        faves_num: 20,
         description: "Giant rocks look super detailed from nature"
       }
     },
