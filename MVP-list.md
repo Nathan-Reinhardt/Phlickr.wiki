@@ -9,4 +9,28 @@ Phlickr, is a Flickr clone, used to store photos on a cloud and able to share th
 
 ### 2. Hosting on Heroku (11/07/2019, 1 Day)
 
-### 3.
+### 3. Photos, all features for a users photos (11/09/2019, 2 Days)
+ * For a user: 
+    * Create a new album
+    * See all
+    * Show a photo
+    * Delete
+    * Update
+
+### 4. Albums, photos in albums (11/12/2019, 3 Days)
+ * Albums have:
+    * Create a new album 
+    * See all
+    * One album holding pictures
+    * Delete
+    * Update
+
+### 5. Comments (11/14/2019, 2 Days)
+ * A user is able to comment on photos
+ * Able to create, remove, and edit comments on a photo
+
+### 6. Follows (11/17/2019, 3 Days)
+ * User is able to follow another user.
+ * User able to unfollow a user they are currently following.
+
+### 7. Production README (11/18/2019, 1 Day)
