@@ -9,7 +9,7 @@ Components are:
       - `Footer`
 
 The following routes, defined in `App` will render between `NavBar` and `Footer`
-###Initial
+### Initial
  * `/`
     - `Splash`
  * `/login`
@@ -17,7 +17,7 @@ The following routes, defined in `App` will render between `NavBar` and `Footer`
  * `/signup`
     - `SessionForm`
 
-###Photos
+### Photos
  * `/photos`
     - `PhotoIndex`
        - `PhotoIndexItem`
@@ -32,4 +32,4 @@ The following routes, defined in `App` will render between `NavBar` and `Footer`
  * `/photos/:photoId/edit`
     - `PhotoForm`
 
-###Albums
+### Albums
