@@ -33,6 +33,7 @@
 | `author_id`     | integer   | not null, indexed, foreign key |
 | `album_id`      | integer   | indexed, foreign key           |
 | `views`         | integer   | not null                       |
+| `faves_num`     | integer   | not null                       |
 | `description`   | string    |                                |
 | `created_at`    | datetime  | not null                       |
 | `updated_at`    | datetime  | not null                       |
@@ -45,7 +46,6 @@
 | column_name  | data type | details                        |
 |--------------|-----------|--------------------------------|
 | `id`         | integer   | not null, primary key          |
-| `faves_num`  | integer   | not null                       |
 | `user_id`    | integer   | not null, indexed, foreign key |
 | `photo_id`   | integer   | not null, indexed, foreign key |
 | `created_at` | datetime  | not null                       |
