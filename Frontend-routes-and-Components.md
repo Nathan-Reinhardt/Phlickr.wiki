@@ -9,6 +9,7 @@ Components are:
       - `PhotoIndex`
          - `PhotoIndexItem`
             - `CommentIndex`
+         - `PhotoShow`
       - `PhotoForm`
       - `AlbumIndex`
          - `AlbumIndexItem`
@@ -16,13 +17,15 @@ Components are:
       - `Footer`
 
 The following routes, defined in `App` will render between `NavBar` and `Footer`
-
+###Initial
  * `/`
     - `Splash`
  * `/login`
     - `SessionForm`
  * `/signup`
     - `SessionForm`
+
+###Photos
  * `/photos`
     - `PhotoIndex`
        - `PhotoIndexItem`
@@ -33,4 +36,8 @@ The following routes, defined in `App` will render between `NavBar` and `Footer`
  * `/photos/new`
     - `PhotoForm`
  * `/photos/:photoId`
-    - 
+    - `PhotoShow`
+ * `/photos/:photoId/edit`
+    - `PhotoForm`
+
+###Albums
