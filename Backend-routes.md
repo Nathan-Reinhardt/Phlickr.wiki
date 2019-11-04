@@ -16,8 +16,11 @@
 ### `albums`
  * `GET /api/albums` - returns relevant albums
  * `GET /api/albums/:id` - returns an album
- * `POST /api/albums` - creates an album
- * `PATCH /api/albums/:id` - edit an album
+
+ * `GET /api/users/users_id/albums` - returns relevant albums
+ * `GET /api/users/users_id/"come back"albums/:id` - returns an album
+ * `POST /api/users/albums` - creates an album
+ * `PATCH /api/users/albums/:id` - edit an album
  * `DELETE /api/albums/:id` - remove an album
 
 ### `photos`
@@ -28,7 +31,7 @@
  * `DELETE /api/photos/:id` - remove a photo
 
 ### `faves`
- * `GET /api/users:/users_id/faves` - all favorites
+ * `GET /api/users/:users_id/faves` - all favorites
  * `POST /api/users/:users_id/faves` - favorite a photo
  * `DELETE /api/users/:users_id/faves/:faves_id` - unfavorite a photo
 
