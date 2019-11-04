@@ -42,7 +42,7 @@
       1: {
         id: 1,
         title: "Aloha",    
-        author_id: 3,
+        user_id: 3,
         album_id: 1,
         views: 10,
         faves_num: 4,
@@ -51,7 +51,7 @@
       2: {
         id: 2,
         title: "Soothing Market",    
-        author_id: 1,
+        user_id: 1,
         album_id: 2,
         views: 25,
         faves_num: 8,
@@ -60,7 +60,7 @@
       2: {
         id: 3,
         title: "Camping Yellowstone",    
-        author_id: 2,
+        user_id: 2,
         album_id: null,
         views: 42,
         faves_num: 20,
