@@ -66,18 +66,18 @@
     },
     faves: {
       1: {
-        id: 1,
-        faves_num: 4,    
+        id: 1, 
+        user_id: 2, 
         photo_id: 2
       },
       2: {
         id: 2,
-        faves_num: 8,    
+        user_id: 3    
         photo_id: 3
       },
       3: {
-        id: 3,
-        faves_num: 20,    
+        id: 3, 
+        user_id: 1,    
         photo_id: 1
       }
     },
