@@ -30,14 +30,14 @@
 |-----------------|-----------|--------------------------------|
 | `id`            | integer   | not null, primary key          |
 | `title`         | string    | not null                       |
-| `author_id`     | integer   | not null, indexed, foreign key |
+| `user_id`       | integer   | not null, indexed, foreign key |
 | `album_id`      | integer   | indexed, foreign key           |
 | `views`         | integer   | not null                       |
 | `faves_num`     | integer   | not null                       |
 | `description`   | string    |                                |
 | `created_at`    | datetime  | not null                       |
 | `updated_at`    | datetime  | not null                       |
-* `author_id` references `users`
+* `user_id` references `users`
 * `album_id` references `albums`
 * index on `author_id, unique: true`
 * index on `album_id, unique: true`
