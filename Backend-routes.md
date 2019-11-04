@@ -28,8 +28,9 @@
  * `DELETE /api/photos/:id` - remove a photo
 
 ### `faves`
- * `POST /api/photos/:photo_id/faves` - favorite a photo
- * `DELETE /api/photos/:photo_id/faves` - unfavorite a photo
+ * `GET /api/users:/users_id/faves` - all favorites
+ * `POST /api/users/:users_id/faves` - favorite a photo
+ * `DELETE /api/users/:users_id/faves/:faves_id` - unfavorite a photo
 
 ### `comments`
  * `GET /api/photos/:photo_id/comments` 
