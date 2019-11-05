@@ -23,7 +23,7 @@ Note: "Will add delete in here later"
  * `/photos`
     - `PhotoIndex`
        - `PhotoIndexItem`
- * `/photos/:id
+ * `/photos/:id`
     - `PhotoShow`
 
  * `/users/:userId/photos`
