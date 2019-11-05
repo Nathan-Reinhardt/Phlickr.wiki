@@ -11,7 +11,7 @@ Phlickr, is a Flickr clone, used to store photos on a cloud and able to share th
 
 ### 3. Photos, all features for a users photos (11/09/2019, 2 Days)
  * For a user: 
-    * Create a new album
+    * Create a new photo
     * See all
     * Show a photo
     * Delete
