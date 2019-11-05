@@ -30,7 +30,7 @@ Note: "Will add delete in here later"
     - `ProfileComponent`
     - `PhotoIndex`
        - `PhotoIndexItem`
- * `/users/:userId/photos/:id
+ * `/users/:userId/photos/:id`
     - `ProfileComponent`
     - `PhotoShow`
  * `/users/:userId/photos/new`
@@ -42,14 +42,14 @@ Note: "Will add delete in here later"
 * `/albums`
     - `AlbumIndex`
        - `AlbumIndexItem`
- * `/albums/:id
+ * `/albums/:id`
     - `AlbumShow`
 
  * `/users/:userId/albums`
     - `ProfileComponent`
     - `AlbumIndex`
        - `AlbumIndexItem`
- * `/users/:userId/albums/:id
+ * `/users/:userId/albums/:id`
     - `ProfileComponent`
     - `AlbumShow`
  * `/users/:userId/albums/new`
