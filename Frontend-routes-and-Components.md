@@ -63,7 +63,7 @@ Note: "Will add delete in here later"
     - `FavesIndex`
        - `FavesIndexItem`
  * `/users/:userId/faves/new`
-    - `FavesForm
+    - `FavesForm`
 
 ### Comments
  * `/photos/:photoId/comments`
