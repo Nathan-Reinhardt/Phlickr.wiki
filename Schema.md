@@ -23,7 +23,6 @@
 | `created_at` | datetime  | not null                       |
 | `updated_at` | datetime  | not null                       |
 * `user_id` references `users`
-* index on `user_id, unique: true`
 
 ## `photos`
 | column_name     | data type | details                        |
@@ -31,7 +30,7 @@
 | `id`            | integer   | not null, primary key          |
 | `title`         | string    | not null                       |
 | `user_id`       | integer   | not null, foreign key          |
-| `album_id`      | integer   | indexed, foreign key           |
+| `album_id`      | integer   | foreign key                    |
 | `views`         | integer   | not null                       |
 | `faves_num`     | integer   | not null                       |
 | `description`   | string    |                                |
@@ -39,14 +38,12 @@
 | `updated_at`    | datetime  | not null                       |
 * `user_id` references `users`
 * `album_id` references `albums`
-* index on `author_id, unique: true`
-* index on `album_id, unique: true`
 
 ## `faves`
 | column_name  | data type | details                        |
 |--------------|-----------|--------------------------------|
 | `id`         | integer   | not null, primary key          |
-| `user_id`    | integer   | not null, indexed, foreign key |
+| `user_id`    | integer   | not null, foreign key          |
 | `photo_id`   | integer   | not null, indexed, foreign key |
 | `created_at` | datetime  | not null                       |
 | `updated_at` | datetime  | not null                       |
@@ -58,7 +55,7 @@
 | column_name  | data type | details                        |
 |--------------|-----------|--------------------------------|
 | `id`         | integer   | not null, primary key          |
-| `user_id`    | integer   | not null, indexed, foreign key |
+| `user_id`    | integer   | not null, foreign key          |
 | `photo_id`   | integer   | not null, indexed, foreign key |
 | `body`       | string    | not null                       |
 | `created_at` | datetime  | not null                       |
